@@ -1,16 +1,42 @@
-## Hi there 👋
+# Eren Yeager
 
-<!--
-**ambadybpp-byte/ambadybpp-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI & Data Science Engineering Student
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Engineering Student
+
+🤖 Learning Artificial Intelligence & Data Science
+
+🏎️ Passionate about Motorsports
+
+✈️ Interested in Aviation Technology
+
+💻 Hackathon Participant
+
+## Current Skills
+
+- Python
+- C Programming
+- Data Structures
+- Git & GitHub
+- Artificial Intelligence
+
+## Current Projects
+
+🚀 Aircraft Taxiing AI
+
+🚀 Driver Fatigue Detection System
+
+🚀 AI Hackathon Projects
+
+## Goals
+
+- Become an AI Engineer
+- Work on Automotive Technology
+- Work on Aviation Technology
+- Build Real-World Intelligent Systems
+
+## Connect With Me
+
+GitHub: @embadybpp-byte

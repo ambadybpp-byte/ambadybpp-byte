@@ -39,4 +39,4 @@ AI & Data Science Engineering Student
 
 ## Connect With Me
 
-GitHub: @embadybpp-byte
+GitHub: @ambadybpp-byte
